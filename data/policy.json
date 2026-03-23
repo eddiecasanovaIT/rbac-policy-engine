@@ -1,0 +1,20 @@
+{
+  "roles": {
+    "admin": ["read", "write", "delete", "manage_users"],
+    "auditor": ["read"],
+    "helpdesk": ["read", "reset_password"],
+    "developer": ["read", "write"]
+  },
+  "users": {
+    "eddie": ["admin"],
+    "alice": ["auditor"],
+    "bob": ["helpdesk", "developer"],
+    "charlie": []
+  },
+  "resources": {
+    "user_accounts": ["admin", "helpdesk"],
+    "audit_logs": ["admin", "auditor"],
+    "codebase": ["admin", "developer"],
+    "reports": ["admin", "auditor", "developer"]
+  }
+}
